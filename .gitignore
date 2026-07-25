@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model treningi natijasida generatsiya bo'ladigan fayllar
+models/*.joblib
+models/*.png
+models/*.pt
+models/*.pth
+
+# Kaggle uslubidagi eski skript uchun (agar checkpoint qo'shilsa)
+*.ckpt
