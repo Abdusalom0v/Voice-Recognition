@@ -128,3 +128,4 @@ Bashorat qilingan buyruq: 'stop' (ishonch: 74.0%)
 ## 📄 Litsenziya
 
 Ushbu loyiha ta'lim maqsadida (o'quv topshirig'i sifatida) yaratilgan.
+"# Voice-Recognition" 
